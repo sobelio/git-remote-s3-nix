@@ -12,7 +12,7 @@ Add this flake as an input to use git-remote-s3 in your project:
 {
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-    git-remote-s3.url = "github:yourusername/git-remote-s3-nix";
+    git-remote-s3.url = "github:sobelio/git-remote-s3-nix";
   };
 
   outputs = { self, nixpkgs, git-remote-s3, ... }:
@@ -34,10 +34,10 @@ Add this flake as an input to use git-remote-s3 in your project:
 
 ```bash
 # Install to current profile
-nix profile install github:yourusername/git-remote-s3-nix
+nix profile install github:sobelio/git-remote-s3-nix
 
 # Or run without installing
-nix run github:yourusername/git-remote-s3-nix
+nix run github:sobelio/git-remote-s3-nix
 ```
 
 ### Try it out locally
